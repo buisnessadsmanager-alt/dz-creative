@@ -1,0 +1,7 @@
+{
+  "name": "DzCreative Studio - AI Product Shooting",
+  "description": "Une plateforme professionnelle pour les agences publicitaires algériennes permettant de générer des shootings produits réalistes et localisés.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
